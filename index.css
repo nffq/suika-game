@@ -1,0 +1,53 @@
+:root {
+    width: 100%;
+    height: 100%;
+    font: 700 18px sans-serif;
+}
+
+body {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    color: #e68b53;
+    background-color: #ffe1ae;
+    align-content: center;
+}
+
+#game-area {
+    position: relative;
+    margin: auto;
+    user-select: none;
+    box-shadow: 0 10px 20px #0002;
+}
+
+#game-area>* {
+    position: absolute;
+    inset: 0;
+    align-content: center;
+    text-align: center;
+}
+
+#game-canvas {
+    display: block;
+    outline: none;
+}
+
+#game-over {
+    background-color: #0009;
+    transition: .3s;
+}
+
+#game-over.hidden {
+    pointer-events: none;
+    opacity: 0;
+}
+
+#game-score {
+    font-size: 2rem;
+    text-shadow: 0 5px 10px #0002;
+}
+
+#game-load:hover {
+    color: #fff;
+    cursor: pointer;
+}
